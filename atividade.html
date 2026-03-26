@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form method="POST">
+        <fieldset>
+            <legend>Informações Básicas</legend>
+            <label for="Nome">Nome -</label>
+            <input type="text" id="Nome" name="Nome" placeholder="Digite seu nome" required>
+            <br>
+
+            <label for="Email">Email -</label>
+            <input type="email" id="Email" name="Email" placeholder="Digite seu email" required>
+            <br>
+
+            <label for="Idade">Idade -</label>
+            <input type="password" id="password" name="password" placeholder="Digite sua senha" required min="6">
+            <br>
+
+            <label for="Data">Data -</label>
+            <input type="date" id="Data" name="date" aria-placeholder="Digite a data de hoje" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações Adicionais</legend>
+            <label for="Genero">Qual seu genêro? </label>
+            <input type="radio" id="Genero" name="Genero">
+            <label>Masculino</label>
+            <input type="radio" id="Genero" name="Genero">
+            <label>Feminino</label>
+            <input type="radio" id="Genero" name="Genero">
+            <label>Outro</label>
+
+            <br>
+            <label for="Interesses">Quais seus interesses? </label>
+            <input type="checkbox" id="Interesses" name="Interesses">
+            <label>Tecnologia</label>
+            <input type="checkbox" id="Interesses" name="Interesses">
+            <label>Esportes</label>
+            <input type="checkbox" id="Interesses" name="Interesses">
+            <label>Música</label>
+            <input type="checkbox" id="Interesses" name="Interesses">
+            <label>Jogos</label>
+
+            <br>
+            <label for="País">Qual seu país? </label>
+                <select>
+                    <option>Brasil</option>
+                    <option>Argentina</option>
+                    <option>Butão</option>
+                </select>
+        </fieldset>
+   
+        
+        <fieldset>
+            <legend>Outros Campos</legend>
+            <label for="Foto">Foto de perfil: </label>
+            <input type="file">
+            <br>
+            
+            <label for="cor">Sua cor favorita: </label>
+            <input type="color" id="cor" name="cor">
+            <br>
+
+            <label for="satisfação">Qual seu nivel de satisfação? </label>
+            <input type="range" id="satisfação" name="satisfação" min="0" max="10">
+
+        </fieldset>
+
+        <fieldset>
+             <legend>Mensagem</legend>
+        <label for="Texto">Campo de texto: </label>
+        <br>
+
+        <textarea placeholder="Digite aqui..." required style="text-align: center;"></textarea>
+        </fieldset>
+
+        <br>
+        <br>
+        <label for="nome">Enviar Formulário: </label>
+        <button type="submit" value="Enviar">Enviar</button>
+        <br>
+        <label for="Limpar"> Limpa Formulário: </label>
+        <button type="reset" value="Limpar">Limpar</button>
+    </form>
+    <script>
+        alert("Formulário!");
+    </script>
+</body>
+</html>
